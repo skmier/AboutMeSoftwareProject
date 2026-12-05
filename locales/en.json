@@ -1,0 +1,148 @@
+{
+  "site": {
+    "name": "Saken Meiirzhan",
+    "skip": "Skip to main content",
+    "menu": "Open menu",
+    "menuClose": "Close menu",
+    "navLabel": "Main navigation",
+    "langLabel": "Language",
+    "themeToggle": "Toggle dark or light theme",
+    "footerNote": "Personal website. Student project for a software engineering course."
+  },
+  "nav": {
+    "home": "Home",
+    "education": "Education",
+    "subjects": "Subjects",
+    "activities": "Activities",
+    "projects": "Projects",
+    "plans": "Plans",
+    "contact": "Contact"
+  },
+  "pages": {
+    "home": {
+      "title": "Saken Meiirzhan — Information Systems student at KBTU",
+      "meta": "Personal website of Saken Meiirzhan, a third-year Information Systems student at KBTU: education, subjects, activities, projects and plans.",
+      "greeting": "Hello, I am",
+      "role": "Third-year Information Systems student at KBTU",
+      "intro1": "I study Information Systems at Kazakh-British Technical University in Almaty. I am interested in programming, cybersecurity and networks, and I enjoy turning course knowledge into small working projects.",
+      "intro2": "Outside my studies I train boxing and judo, play football, follow Formula 1, and relax with music, movies and anime.",
+      "photoAlt": "Portrait of Saken Meiirzhan",
+      "photosTitle": "Photos",
+      "photoAlt1": "Personal photo of Saken Meiirzhan",
+      "photoAlt2": "Portrait of Saken Meiirzhan",
+      "photoAlt3": "Saken Meiirzhan at KBTU",
+      "photoAlt4": "Portrait of Saken Meiirzhan outdoors",
+      "interestsTitle": "Interests",
+      "interests": ["Programming", "Cybersecurity", "Networks", "Mathematics", "Boxing", "Judo", "Football", "Formula 1", "Anime", "Movies", "Marvel and DC", "Arctic Monkeys", "Music", "Japanese culture", "Learning languages"],
+      "sectionsTitle": "Explore the site",
+      "educationDesc": "KBTU and my previous school.",
+      "subjectsDesc": "Completed courses by semester.",
+      "activitiesDesc": "Hobbies, achievements and extracurriculars.",
+      "projectsDesc": "Study and personal projects, skills.",
+      "plansDesc": "Study and career plans.",
+      "contactDesc": "Email, links and a contact form."
+    },
+    "education": {
+      "title": "Education — Saken Meiirzhan",
+      "meta": "Education path: KBTU, Information Systems, and secondary school No. 185 gymnasium in Almaty.",
+      "heading": "Education",
+      "intro": "My study path so far.",
+      "timelineLabel": "Education timeline",
+      "kbtuTitle": "KBTU — Kazakh-British Technical University",
+      "kbtuDetail": "Bachelor's degree, Information Systems, 3rd year. Almaty.",
+      "schoolTitle": "Gymnasium No. 185",
+      "schoolDetail": "Secondary education, Almaty."
+    },
+    "subjects": {
+      "title": "Completed Subjects — Saken Meiirzhan",
+      "meta": "Completed university courses by semester: programming, mathematics, networks, databases and more.",
+      "heading": "Completed subjects",
+      "intro": "Courses I have completed at KBTU, grouped by semester.",
+      "sem1Title": "Semester 1",
+      "sem2Title": "Semester 2",
+      "sem3Title": "Semester 3",
+      "sem4Title": "Semester 4",
+      "sem5Title": "Semester 5",
+      "sem1": ["Calculus 1", "Foreign Language", "History of Kazakhstan", "Information and Communication Technologies", "Linear Algebra for Engineers", "Programming Principles I"],
+      "sem2": ["Calculus 2", "Discrete Structures", "Foreign Language", "Socio-Political Knowledge Module", "Programming Principles II"],
+      "sem3": ["Algorithms and Data Structures", "Computer Architecture", "Databases", "Physical Education", "Russian Language", "Statistics"],
+      "sem4": ["IT Infrastructure and Computer Networks", "Enterprise Architecture", "Object-Oriented Programming and Design", "Physical Education", "Professional Kazakh Language (C2)", "Web Development"],
+      "sem5": ["Basics of Information Systems", "Cyber Security Fundamentals", "Fundamentals of Business for Information Systems", "IT Audit", "Software Engineering", "Turkish Language"]
+    },
+    "activities": {
+      "title": "Activities and Achievements — Saken Meiirzhan",
+      "meta": "Hobbies, sports, achievements and extracurricular activities.",
+      "heading": "Activities and achievements",
+      "hobbiesTitle": "Hobbies and sports",
+      "hobbies": ["Boxing", "Gym training", "Football", "Judo"],
+      "achievementsTitle": "Achievements",
+      "achievements": ["3rd place in a city boxing competition", "Winner of a mathematics olympiad", "2nd place in a district English olympiad", "One of the best students at my school", "20/20 points in History of Kazakhstan", "Helped friends prepare for a mathematics exam", "Helped a friend prepare for History of Kazakhstan — he won a grant"],
+      "extraTitle": "Extracurricular activities",
+      "extra": ["Boxing training", "Gym", "Playing football"]
+    },
+    "projects": {
+      "title": "Projects and Skills — Saken Meiirzhan",
+      "meta": "Study and personal projects: Android, fullstack and Java applications, plus technical skills.",
+      "heading": "Projects and skills",
+      "intro": "Projects I have built while studying. Code is available on my GitHub profile.",
+      "projectsTitle": "Projects",
+      "projects": ["News app — Android application", "MovieApp — fullstack application", "Task tracker", "PyGame — a small game written with PyGame", "Smart Campus", "Uni System — Java OOP project"],
+      "githubNote": "See my GitHub profile for code and updates.",
+      "skillsTitle": "Skills",
+      "skills": ["Kotlin", "Java", "Jetpack Compose", "XML", "SQL", "C++", "Python", "Computer networks: OSI model, TCP/IP"]
+    },
+    "plans": {
+      "title": "Future Plans — Saken Meiirzhan",
+      "meta": "Study and career plans: master's degree abroad, teaching and a career in cybersecurity.",
+      "heading": "Future plans",
+      "p1": "My first goal is to finish my bachelor's degree successfully.",
+      "p2": "After that I want to enter a foreign university for a master's degree, and in the long run to teach students in our country.",
+      "p3": "Professionally, I want to work as a cybersecurity specialist and eventually grow into the role of CISO."
+    },
+    "contact": {
+      "title": "Contact — Saken Meiirzhan",
+      "meta": "Public contacts: email, GitHub and LinkedIn profiles, plus a simple contact form.",
+      "heading": "Contact",
+      "intro": "The fastest way to reach me is email. I am also on GitHub and LinkedIn.",
+      "emailLabel": "Email",
+      "githubLabel": "GitHub",
+      "linkedinLabel": "LinkedIn",
+      "formTitle": "Write me a message",
+      "privacyTitle": "Privacy",
+      "privacy": "This website has no backend and stores nothing. The contact form only opens your own email application with the message pre-filled — no data is saved or sent from the site itself."
+    }
+  },
+  "chatbot": {
+    "launcher": "Ask about me",
+    "title": "Ask about me",
+    "close": "Close FAQ assistant",
+    "disclaimer": "Automatic FAQ assistant. It is not a real person or an AI that knows more than this page.",
+    "suggestionsTitle": "Suggested questions",
+    "welcome": "Hello. Choose a question or ask about my education, interests, projects, plans or contact details.",
+    "inputLabel": "Your question",
+    "inputPlaceholder": "Type a question (up to 200 characters)",
+    "send": "Ask",
+    "empty": "Please type a question.",
+    "fallback": "I don't know that from my FAQ. Please use the Contact page.",
+    "faq": [
+      {"question": "What do you study?", "answer": "I study Information Systems at KBTU and I am in my third year.", "keywords": ["education", "study", "university", "kbtu", "student", "degree"]},
+      {"question": "What is your major?", "answer": "My major is Information Systems.", "keywords": ["major", "specialization", "field", "information systems"]},
+      {"question": "Where did you study before KBTU?", "answer": "I studied at Gymnasium No. 185 in Almaty.", "keywords": ["school", "high school", "gymnasium", "before kbtu", "185", "almaty"]},
+      {"question": "What are your interests?", "answer": "My interests include programming, cybersecurity, networks, mathematics, boxing, judo, football, Formula 1, anime, movies, music, Japanese culture and learning languages.", "keywords": ["interests", "hobbies", "programming", "cybersecurity", "networks", "boxing", "football", "formula 1", "anime", "music"]},
+      {"question": "What are your achievements?", "answer": "My achievements include 3rd place in a city boxing competition, winning a mathematics olympiad, 2nd place in a district English olympiad and helping friends prepare for exams.", "keywords": ["achievements", "awards", "competition", "boxing", "olympiad", "math", "english"]},
+      {"question": "What projects have you worked on?", "answer": "My projects include a News app, MovieApp, a Task tracker, PyGame, Smart Campus and Uni System. My skills include Kotlin, Java, Jetpack Compose, XML, SQL, C++, Python and computer networks.", "keywords": ["projects", "project", "news app", "movieapp", "task tracker", "pygame", "smart campus", "uni system", "skills", "kotlin", "java", "python"]},
+      {"question": "What are your future plans?", "answer": "I want to finish my bachelor's degree, enter a foreign university for a master's degree, teach students in Kazakhstan and work toward becoming a cybersecurity specialist and CISO.", "keywords": ["plans", "future", "master", "master's", "career", "cybersecurity specialist", "ciso", "teaching"]},
+      {"question": "How can I contact you?", "answer": "Please use the Contact page for my public email, GitHub, LinkedIn and the contact form.", "keywords": ["contact", "email", "github", "linkedin", "message", "reach"]}
+    ]
+  },
+  "form": {
+    "name": "Your name",
+    "email": "Your email",
+    "message": "Your message",
+    "send": "Send message",
+    "errName": "Please enter your name.",
+    "errEmail": "Please enter a valid email address.",
+    "errMsg": "Please write a message.",
+    "sentNote": "Your email application should open with the message ready to send. Thank you!"
+  }
+}

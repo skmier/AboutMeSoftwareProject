@@ -1,0 +1,148 @@
+{
+  "site": {
+    "name": "Saken Meiirzhan",
+    "skip": "Ana içeriğe geç",
+    "menu": "Menüyü aç",
+    "menuClose": "Menüyü kapat",
+    "navLabel": "Ana gezinme",
+    "langLabel": "Dil",
+    "themeToggle": "Koyu veya açık temayı değiştir",
+    "footerNote": "Kişisel web sitesi. Yazılım mühendisliği dersi için öğrenci projesi."
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "education": "Eğitim",
+    "subjects": "Dersler",
+    "activities": "Faaliyetler",
+    "projects": "Projeler",
+    "plans": "Planlar",
+    "contact": "İletişim"
+  },
+  "pages": {
+    "home": {
+      "title": "Saken Meiirzhan — KBTU Bilişim Sistemleri öğrencisi",
+      "meta": "KBTU'da Bilişim Sistemleri bölümü üçüncü sınıf öğrencisi Saken Meiirzhan'ın kişisel web sitesi: eğitim, dersler, faaliyetler, projeler ve planlar.",
+      "greeting": "Merhaba, ben",
+      "role": "KBTU Bilişim Sistemleri bölümü üçüncü sınıf öğrencisi",
+      "intro1": "Almatı'daki Kazak-British Teknik Üniversitesi'nde Bilişim Sistemleri bölümünde okuyorum. Programlama, siber güvenlik ve ağlarla ilgileniyorum; derste öğrendiklerimi küçük çalışan projelere dönüştürmekten keyif alıyorum.",
+      "intro2": "Derslerim dışında boks ve judo yapıyorum, futbol oynuyorum, Formula 1'i takip ediyorum; müzik, film ve anime ile dinleniyorum.",
+      "photoAlt": "Saken Meiirzhan'ın portresi",
+      "photosTitle": "Fotoğraflar",
+      "photoAlt1": "Saken Meiirzhan'ın kişisel fotoğrafı",
+      "photoAlt2": "Saken Meiirzhan'ın portresi",
+      "photoAlt3": "KBTU'da Saken Meiirzhan",
+      "photoAlt4": "Dışarıda Saken Meiirzhan'ın portresi",
+      "interestsTitle": "İlgi Alanları",
+      "interests": ["Programlama", "Siber Güvenlik", "Ağlar", "Matematik", "Boks", "Judo", "Futbol", "Formula 1", "Anime", "Filmler", "Marvel ve DC", "Arctic Monkeys", "Müzik", "Japon kültürü", "Dil öğrenme"],
+      "sectionsTitle": "Site bölümleri",
+      "educationDesc": "KBTU ve önceki okulum.",
+      "subjectsDesc": "Dönemlere göre tamamlanan dersler.",
+      "activitiesDesc": "Hobiler, başarılar ve ders dışı faaliyetler.",
+      "projectsDesc": "Okul ve kişisel projeler, beceriler.",
+      "plansDesc": "Eğitim ve kariyer planları.",
+      "contactDesc": "E-posta, bağlantılar ve iletişim formu."
+    },
+    "education": {
+      "title": "Eğitim — Saken Meiirzhan",
+      "meta": "Eğitim yolculuğu: KBTU, Bilişim Sistemleri ve Almatı'daki 185 numaralı lise.",
+      "heading": "Eğitim",
+      "intro": "Bugüne kadarki eğitim yolculuğum.",
+      "timelineLabel": "Eğitim zaman çizelgesi",
+      "kbtuTitle": "KBTU — Kazak-British Teknik Üniversitesi",
+      "kbtuDetail": "Lisans, Bilişim Sistemleri, 3. sınıf. Almatı.",
+      "schoolTitle": "185 Numaralı Lise",
+      "schoolDetail": "Ortaöğretim, Almatı."
+    },
+    "subjects": {
+      "title": "Tamamlanan Dersler — Saken Meiirzhan",
+      "meta": "Dönemlere göre tamamlanan üniversite dersleri: programlama, matematik, ağlar, veritabanları ve daha fazlası.",
+      "heading": "Tamamlanan dersler",
+      "intro": "KBTU'da tamamladığım dersler, dönemlere göre.",
+      "sem1Title": "1. dönem",
+      "sem2Title": "2. dönem",
+      "sem3Title": "3. dönem",
+      "sem4Title": "4. dönem",
+      "sem5Title": "5. dönem",
+      "sem1": ["Kalkülüs 1", "Yabancı Dil", "Kazakistan Tarihi", "Bilgi ve İletişim Teknolojileri", "Mühendisler için Lineer Cebir", "Programlama Prensipleri I"],
+      "sem2": ["Kalkülüs 2", "Ayrık Yapılar", "Yabancı Dil", "Sosyo-Politik Bilgi Modülü", "Programlama Prensipleri II"],
+      "sem3": ["Algoritmalar ve Veri Yapıları", "Bilgisayar Mimarisi", "Veritabanları", "Bedel Eğitimi", "Rusça", "İstatistik"],
+      "sem4": ["BT Altyapısı ve Bilgisayar Ağları", "Kurumsal Mimari", "Nesne Yönelimli Programlama ve Tasarım", "Bedel Eğitimi", "Mesleki Kazakça (C2)", "Web Geliştirme"],
+      "sem5": ["Bilişim Sistemlerinin Temelleri", "Siber Güvenlik Temelleri", "Bilişim Sistemleri için İşletme Temelleri", "BT Denetimi", "Yazılım Mühendisliği", "Türkçe"]
+    },
+    "activities": {
+      "title": "Faaliyetler ve Başarılar — Saken Meiirzhan",
+      "meta": "Hobiler, spor, başarılar ve ders dışı faaliyetler.",
+      "heading": "Faaliyetler ve başarılar",
+      "hobbiesTitle": "Hobiler ve spor",
+      "hobbies": ["Boks", "Spor salonu", "Futbol", "Judo"],
+      "achievementsTitle": "Başarılar",
+      "achievements": ["Şehir boks yarışmasında 3.'lük", "Matematik olimpiyatı birincisi", "İlçe İngilizce olimpiyatında 2.'lik", "Okulumun en iyi öğrencilerinden biri", "Kazakistan Tarihi'nden 20/20 puan", "Arkadaşlarıma matematik sınavına hazırlıkta yardım ettim", "Kazakistan Tarihi'nde arkadaşımı hazırladım — burs kazandı"],
+      "extraTitle": "Ders dışı faaliyetler",
+      "extra": ["Boks antrenmanları", "Spor salonu", "Futbol oynamak"]
+    },
+    "projects": {
+      "title": "Projeler ve Beceriler — Saken Meiirzhan",
+      "meta": "Okul ve kişisel projeler: Android ve fullstack uygulamalar, Java projeleri ve teknik beceriler.",
+      "heading": "Projeler ve beceriler",
+      "intro": "Okurken geliştirdiğim projeler. Kod GitHub profilimde mevcut.",
+      "projectsTitle": "Projeler",
+      "projects": ["News app — Android uygulaması", "MovieApp — fullstack uygulama", "Task tracker — görev takipçisi", "PyGame — PyGame ile yazılmış küçük bir oyun", "Smart Campus", "Uni System — Java OOP projesi"],
+      "githubNote": "Kod ve güncellemeler GitHub profilimde.",
+      "skillsTitle": "Beceriler",
+      "skills": ["Kotlin", "Java", "Jetpack Compose", "XML", "SQL", "C++", "Python", "Bilgisayar ağları: OSI modeli, TCP/IP"]
+    },
+    "plans": {
+      "title": "Gelecek Planları — Saken Meiirzhan",
+      "meta": "Eğitim ve kariyer planları: yurt dışında yüksek lisans, öğretmenlik ve siber güvenlik kariyeri.",
+      "heading": "Gelecek planları",
+      "p1": "İlk hedefim lisans eğitimimi başarıyla tamamlamak.",
+      "p2": "Ardından yurt dışında bir üniversitede yüksek lisansa girmek, ileride de ülkemizde öğrencilere ders vermek istiyorum.",
+      "p3": "Mesleki olarak siber güvenlik uzmanı olarak çalışmak ve zamanla CISO seviyesine yükselmek istiyorum."
+    },
+    "contact": {
+      "title": "İletişim — Saken Meiirzhan",
+      "meta": "Herkese açık iletişim: e-posta, GitHub ve LinkedIn profilleri ve basit bir iletişim formu.",
+      "heading": "İletişim",
+      "intro": "Bana en hızlı ulaşma yolu e-postadır. GitHub ve LinkedIn'de de bulunuyorum.",
+      "emailLabel": "E-posta",
+      "githubLabel": "GitHub",
+      "linkedinLabel": "LinkedIn",
+      "formTitle": "Bana mesaj yazın",
+      "privacyTitle": "Gizlilik",
+      "privacy": "Bu sitede sunucu yoktur, hiçbir şey saklanmaz. İletişim formu yalnızca kendi e-posta uygulamanızı mesaj hazır şekilde açar — hiçbir veri siteden kaydedilmez veya gönderilmez."
+    }
+  },
+  "chatbot": {
+    "launcher": "Beni tanıyın",
+    "title": "Beni tanıyın",
+    "close": "SSS yardımcısını kapat",
+    "disclaimer": "Otomatik SSS yardımcısıdır. Gerçek bir kişi veya bu sayfada yazılandan fazlasını bilen bir yapay zekâ değildir.",
+    "suggestionsTitle": "Önerilen sorular",
+    "welcome": "Merhaba. Bir soru seçin veya eğitimim, ilgi alanlarım, projelerim, planlarım ya da iletişim bilgilerim hakkında sorun.",
+    "inputLabel": "Sorunuz",
+    "inputPlaceholder": "Bir soru yazın (en fazla 200 karakter)",
+    "send": "Sor",
+    "empty": "Lütfen bir soru yazın.",
+    "fallback": "Bu sorunun yanıtını SSS listemde bilmiyorum. Lütfen İletişim sayfasını kullanın.",
+    "faq": [
+      {"question": "Ne okuyorsunuz?", "answer": "KBTU'da Bilişim Sistemleri okuyorum ve üçüncü sınıftayım.", "keywords": ["eğitim", "okul", "üniversite", "kbtu", "öğrenci", "lisans", "sınıf"]},
+      {"question": "Bölümünüz nedir?", "answer": "Bölümüm Bilişim Sistemleri.", "keywords": ["bölüm", "uzmanlık", "alan", "bilişim sistemleri"]},
+      {"question": "KBTU'dan önce nerede okudunuz?", "answer": "KBTU'dan önce Almatı'daki 185 numaralı lisede okudum.", "keywords": ["lise", "okul", "gymnasium", "önce", "185", "almati", "almatı"]},
+      {"question": "İlgi alanlarınız nelerdir?", "answer": "Programlama, siber güvenlik, ağlar, matematik, boks, judo, futbol, Formula 1, anime, filmler, müzik, Japon kültürü ve dil öğrenme ile ilgileniyorum.", "keywords": ["ilgi", "hobiler", "programlama", "siber güvenlik", "ağlar", "boks", "futbol", "formula 1", "anime", "müzik"]},
+      {"question": "Başarılarınız nelerdir?", "answer": "Başarılarım arasında şehir boks yarışmasında 3.'lük, matematik olimpiyatı birinciliği, ilçe İngilizce olimpiyatında 2.'lik ve arkadaşlarıma sınav hazırlığında yardım etmek var.", "keywords": ["başarı", "ödül", "yarışma", "boks", "olimpiyat", "matematik", "ingilizce"]},
+      {"question": "Hangi projelerde çalıştınız?", "answer": "News app, MovieApp, Task tracker, PyGame, Smart Campus ve Uni System projelerinde çalıştım. Becerilerim arasında Kotlin, Java, Jetpack Compose, XML, SQL, C++, Python ve bilgisayar ağları var.", "keywords": ["projeler", "proje", "news app", "movieapp", "task tracker", "pygame", "smart campus", "uni system", "beceriler", "kotlin", "java", "python"]},
+      {"question": "Gelecek planlarınız nelerdir?", "answer": "Lisansımı başarıyla tamamlamak, yurt dışında yüksek lisans yapmak, Kazakistan'da öğrencilere ders vermek ve siber güvenlik uzmanı olarak çalışıp CISO olmak istiyorum.", "keywords": ["planlar", "gelecek", "yüksek lisans", "kariyer", "siber güvenlik", "ciso", "öğretmek"]},
+      {"question": "Size nasıl ulaşabilirim?", "answer": "Herkese açık e-postam, GitHub, LinkedIn ve iletişim formum için İletişim sayfasını kullanın.", "keywords": ["iletişim", "ulaşmak", "e-posta", "email", "github", "linkedin", "mesaj"]}
+    ]
+  },
+  "form": {
+    "name": "Adınız",
+    "email": "E-postanız",
+    "message": "Mesajınız",
+    "send": "Mesaj gönder",
+    "errName": "Lütfen adınızı girin.",
+    "errEmail": "Lütfen geçerli bir e-posta adresi girin.",
+    "errMsg": "Lütfen bir mesaj yazın.",
+    "sentNote": "E-posta uygulamanız mesaj hazır halde açılmalı. Teşekkürler!"
+  }
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Публичные контакты: эл. почта, профили GitHub и LinkedIn, а также простая форма связи.">
+  <title>Контакты — Saken Meiirzhan</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/photo-placeholder.svg" type="image/svg+xml">
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main" data-i18n="site.skip">Перейти к основному содержанию</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="site-header__brand" data-i18n="site.name">Saken Meiirzhan</a>
+      <div class="header-controls">
+        <nav class="site-nav" data-site-nav aria-label="Основная навигация" data-i18n-attr="aria-label:site.navLabel">
+          <ul>
+            <li><a href="index.html" data-i18n="nav.home">Главная</a></li>
+            <li><a href="education.html" data-i18n="nav.education">Образование</a></li>
+            <li><a href="subjects.html" data-i18n="nav.subjects">Предметы</a></li>
+            <li><a href="activities.html" data-i18n="nav.activities">Деятельность</a></li>
+            <li><a href="projects.html" data-i18n="nav.projects">Проекты</a></li>
+            <li><a href="plans.html" data-i18n="nav.plans">Планы</a></li>
+            <li><a href="contact.html" aria-current="page" data-i18n="nav.contact">Контакты</a></li>
+          </ul>
+        </nav>
+        <div class="lang" role="group" aria-label="Язык" data-i18n-attr="aria-label:site.langLabel">
+          <span class="lang__label" data-i18n="site.langLabel">Язык</span>
+          <button type="button" class="lang__btn" data-lang-option="kk">KK</button>
+          <button type="button" class="lang__btn" data-lang-option="ru" aria-pressed="false">RU</button>
+          <button type="button" class="lang__btn" data-lang-option="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang__btn" data-lang-option="tur" aria-pressed="false">TUR</button>
+        </div>
+        <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false" aria-label="Переключить тёмную или светлую тему" data-i18n-attr="aria-label:site.themeToggle">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-label="Открыть меню" data-i18n-attr="aria-label:site.menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <h1 data-i18n="pages.contact.heading">Контакты</h1>
+      <p data-i18n="pages.contact.intro">Самый быстрый способ связаться со мной — эл. почта. Я также есть на GitHub и LinkedIn.</p>
+
+      <section class="section card" data-reveal>
+        <h2 class="visually-hidden" data-i18n="pages.contact.heading">Контакты</h2>
+        <div class="contact-links">
+          <p><strong data-i18n="pages.contact.emailLabel">Эл. почта</strong><br><a href="#" data-email rel="noopener noreferrer"></a></p>
+          <p><strong data-i18n="pages.contact.githubLabel">GitHub</strong><br><a href="https://github.com/skmier" rel="noopener noreferrer" target="_blank">github.com/skmier</a></p>
+          <p><strong data-i18n="pages.contact.linkedinLabel">LinkedIn</strong><br><a href="https://www.linkedin.com/in/meiirzhan-saken-2063ab3b3/" rel="noopener noreferrer" target="_blank">linkedin.com/in/meiirzhan-saken</a></p>
+        </div>
+      </section>
+
+      <section class="section" data-reveal>
+        <h2 data-i18n="pages.contact.formTitle">Напишите мне</h2>
+        <form data-contact-form novalidate>
+          <div class="field">
+            <label for="name" data-i18n="form.name">Ваше имя</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+            <p class="field-error" id="name-error" hidden></p>
+          </div>
+          <div class="field">
+            <label for="email" data-i18n="form.email">Ваш email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+            <p class="field-error" id="email-error" hidden></p>
+          </div>
+          <div class="field">
+            <label for="message" data-i18n="form.message">Ваше сообщение</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <p class="field-error" id="message-error" hidden></p>
+          </div>
+          <button type="submit" class="btn" data-i18n="form.send">Отправить сообщение</button>
+          <p class="form-note" id="form-sent" hidden></p>
+        </form>
+      </section>
+
+      <section class="section" data-reveal>
+        <h2 data-i18n="pages.contact.privacyTitle">Конфиденциальность</h2>
+        <p data-i18n="pages.contact.privacy">На сайте нет сервера, и ничего не сохраняется. Форма связи лишь открывает ваше почтовое приложение с готовым письмом — никакие данные с сайта не сохраняются и не отправляются.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><span data-i18n="site.footerNote"></span> © <span data-year>2026</span> <span data-i18n="site.name"></span></p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>
