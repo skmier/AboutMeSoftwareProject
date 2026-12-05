@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal website of Saken Meiirzhan, Information Systems student at KBTU.">
+  <title>Saken Meiirzhan — KBTU</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/photo-placeholder.svg" type="image/svg+xml">
+  <meta property="og:image" content="https://bolt.new/static/og_default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main" data-i18n="site.skip">Перейти к основному содержанию</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="site-header__brand" data-i18n="site.name">Saken Meiirzhan</a>
+      <div class="header-controls">
+        <nav class="site-nav" data-site-nav aria-label="Основная навигация" data-i18n-attr="aria-label:site.navLabel">
+          <ul>
+            <li><a href="index.html" aria-current="page" data-i18n="nav.home">Главная</a></li>
+            <li><a href="education.html" data-i18n="nav.education">Образование</a></li>
+            <li><a href="subjects.html" data-i18n="nav.subjects">Предметы</a></li>
+            <li><a href="activities.html" data-i18n="nav.activities">Деятельность</a></li>
+            <li><a href="projects.html" data-i18n="nav.projects">Проекты</a></li>
+            <li><a href="plans.html" data-i18n="nav.plans">Планы</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Контакты</a></li>
+          </ul>
+        </nav>
+        <div class="lang" role="group" aria-label="Язык" data-i18n-attr="aria-label:site.langLabel">
+          <span class="lang__label" data-i18n="site.langLabel">Язык</span>
+          <button type="button" class="lang__btn" data-lang-option="kk">KK</button>
+          <button type="button" class="lang__btn" data-lang-option="ru" aria-pressed="false">RU</button>
+          <button type="button" class="lang__btn" data-lang-option="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang__btn" data-lang-option="tur" aria-pressed="false">TUR</button>
+        </div>
+        <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false" aria-label="Переключить тёмную или светлую тему" data-i18n-attr="aria-label:site.themeToggle">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-label="Открыть меню" data-i18n-attr="aria-label:site.menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <section class="hero">
+        <img src="assets/photo_2_2026-12-05_18-04-25.jpg" alt="Портрет Saken Meiirzhan" class="hero__photo" width="200" height="200" data-i18n-attr="alt:pages.home.photoAlt">
+        <div>
+          <p class="hero__greeting" data-i18n="pages.home.greeting">Здравствуйте, я</p>
+          <h1 data-i18n="site.name">Saken Meiirzhan</h1>
+          <p class="hero__role" data-i18n="pages.home.role">Студент 3 курса специальности «Информационные системы», КБТУ</p>
+          <p data-i18n="pages.home.intro1"></p>
+          <p data-i18n="pages.home.intro2"></p>
+        </div>
+      </section>
+
+      <section class="section" data-reveal>
+        <h2 data-i18n="pages.home.photosTitle">Фотографии</h2>
+        <div class="photo-grid">
+          <figure class="photo-card">
+            <img src="assets/photo_1_2026-12-05_18-04-25.jpg" alt="Личная фотография Saken Meiirzhan" width="960" height="1280" loading="lazy" data-i18n-attr="alt:pages.home.photoAlt1">
+          </figure>
+          <figure class="photo-card">
+            <img src="assets/photo_2_2026-12-05_18-04-25.jpg" alt="Портрет Saken Meiirzhan" width="960" height="1280" loading="lazy" data-i18n-attr="alt:pages.home.photoAlt2">
+          </figure>
+          <figure class="photo-card">
+            <img src="assets/photo_3_2026-12-05_18-04-25.jpg" alt="Saken Meiirzhan в КБТУ" width="960" height="1280" loading="lazy" data-i18n-attr="alt:pages.home.photoAlt3">
+          </figure>
+          <figure class="photo-card">
+            <img src="assets/photo_4_2026-12-05_18-04-25.jpg" alt="Портрет Saken Meiirzhan на улице" width="960" height="1280" loading="lazy" data-i18n-attr="alt:pages.home.photoAlt4">
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" data-reveal>
+        <h2 data-i18n="pages.home.interestsTitle">Интересы</h2>
+        <div class="chips" data-i18n="pages.home.interests"></div>
+      </section>
+
+      <section class="section" data-reveal>
+        <h2 data-i18n="pages.home.sectionsTitle">Разделы сайта</h2>
+        <div class="grid grid--3">
+          <a class="card" href="education.html">
+            <h3 data-i18n="nav.education">Образование</h3>
+            <p data-i18n="pages.home.educationDesc">КБТУ и моя прежняя школа.</p>
+          </a>
+          <a class="card" href="subjects.html">
+            <h3 data-i18n="nav.subjects">Предметы</h3>
+            <p data-i18n="pages.home.subjectsDesc">Пройденные предметы по семестрам.</p>
+          </a>
+          <a class="card" href="activities.html">
+            <h3 data-i18n="nav.activities">Деятельность</h3>
+            <p data-i18n="pages.home.activitiesDesc">Хобби, достижения и внеучебная деятельность.</p>
+          </a>
+          <a class="card" href="projects.html">
+            <h3 data-i18n="nav.projects">Проекты</h3>
+            <p data-i18n="pages.home.projectsDesc">Учебные и личные проекты, навыки.</p>
+          </a>
+          <a class="card" href="plans.html">
+            <h3 data-i18n="nav.plans">Планы</h3>
+            <p data-i18n="pages.home.plansDesc">Планы на учёбу и карьеру.</p>
+          </a>
+          <a class="card" href="contact.html">
+            <h3 data-i18n="nav.contact">Контакты</h3>
+            <p data-i18n="pages.home.contactDesc">Эл. почта, ссылки и форма связи.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><span data-i18n="site.footerNote"></span> © <span data-year>2026</span> <span data-i18n="site.name"></span></p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>
